@@ -2,6 +2,7 @@
   <h1>KhaiIT</h1>
   <p><strong>Software Development · Embedded Systems & IoT · IT Infrastructure</strong></p>
   <p>Building practical software, connected devices and tools for everyday workflows.</p>
+  <p><a href="https://khainh96.ggff.net/"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp; <a href="mailto:contact@khainh96.ggff.net">Contact</a></p>
   <p>
     <a href="#featured-projects">Featured Projects</a> &nbsp;·&nbsp;
     <a href="#other-projects">Other Projects</a> &nbsp;·&nbsp;
@@ -26,6 +27,10 @@ A connected Android and ESP32-S3 system for controlling home devices using infra
 
 ### Applications & Utilities
 
+**[SPX Label Studio](https://spx.khainh96.ggff.net/)** — Browser-based shipping label tool with CODE128 barcode generation, PNG export, desktop printing and compatible Bluetooth printer support.
+
+`JavaScript` · `SVG` · `Web Bluetooth` · `Vercel`
+
 | Project | Project |
 | :--- | :--- |
 | **[KWallet](https://github.com/khaivn1996/qlct_fe)** — Personal finance management with wallets, transactions, categories and reports.<br><br>`Vue 3` · `TypeScript` · `NestJS` · `Prisma` · `SQLite`<br><br>[Frontend](https://github.com/khaivn1996/qlct_fe) · [Backend](https://github.com/khaivn1996/qlct_be) | **[Hi75C Pro Artemis Native RGB](https://github.com/khaivn1996/Hi75CProArtemisNativeRGB)** — Native wired USB RGB plugin for the LEOBOG Hi75C Pro keyboard, with per-key lighting effects and USB reconnection handling.<br><br>`C#` · `.NET` · `Artemis RGB` · `USB HID` |
@@ -44,9 +49,9 @@ A connected Android and ESP32-S3 system for controlling home devices using infra
 | :--- | :--- |
 | Mobile | Kotlin · Android · Jetpack Compose · Material 3 |
 | Embedded & IoT | C++ · ESP32-S3 · Arduino · PlatformIO · IR · USB HID |
-| Web & Backend | TypeScript · Vue 3 · NestJS · PHP · REST APIs |
+| Web & Backend | TypeScript · Vue 3 · NestJS · PHP · REST APIs · Web Bluetooth |
 | Desktop & Automation | C# · .NET · Python · JavaScript |
-| Data & Infrastructure | SQLite · Prisma · SQL Server · Linux · OpenWrt · Git · GitHub |
+| Data & Infrastructure | SQLite · Prisma · SQL Server · Linux · OpenWrt · Git · GitHub · Cloudflare · Vercel |
 
 ---
 
